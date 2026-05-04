@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Data files (download separately per README)
+**/data/*.csv
+**/data/*.parquet
+**/data/*.json
+**/data/*.zip
+**/data/raw/
+**/data/processed/
+
+# Trained model artifacts
+**/models/artifacts/
+**/*.pkl
+**/*.joblib
+**/*.h5
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
